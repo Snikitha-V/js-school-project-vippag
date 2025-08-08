@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Timeline App</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header>
@@ -15,26 +16,43 @@
   </header>
 
   <main>
-    <nav id="filters"></nav>
+    <nav id="filters">
+      <!-- Placeholder for filters (e.g., buttons or dropdowns) -->
+      <button>Filter 1</button>
+      <button>Filter 2</button>
+      <button>Filter 3</button>
+    </nav>
+    <section id="timeline" style="position: relative;">
+      <!-- Example of timeline events -->
+      <div class="event">
+        <div class="event-marker"></div>
+        <div class="event-label">2005</div>
+      </div>
+      <div class="event">
+        <div class="event-marker"></div>
+        <div class="event-label">2016–2020</div>
+      </div>
+      <div class="event">
+        <div class="event-marker"></div>
+        <div class="event-label">2021</div>
+      </div>
+      <div class="event">
+        <div class="event-marker"></div>
+        <div class="event-label">2022</div>
+      </div>
+      <div class="event">
+        <div class="event-marker"></div>
+        <div class="event-label">2023</div>
+      </div>
+    </section>
 
-    <section id="timeline"></section>
-
-    <div id="modal"></div>
-    <hr />
-    <article>
-      <h1>Project Timeline Tracker</h1>
-      <p>This initial phase focuses on defining the core idea, setting goals, and outlining the project roadmap. The team collaborates to:</p>
-      <hr />
-      <ul>
-        <li>Brainstorm and refine the project concept</li>
-        <li>Conduct preliminary research</li>
-        <li>Establish objectives and success criteria</li>
-        <li>Create a high-level timeline for development</li>
-      </ul>
-      <p>Stage One lays the foundation for all future work, ensuring alignment and clarity before moving forward.</p>
-      <hr />
-    </article>
-    <hr/>
+    <div id="modal">
+      <div class="modal-content">
+        <h2>Event Details</h2>
+        <p>Details about the selected event will go here.</p>
+        <button id="close-modal">Close</button>
+      </div>
+    </div>
   </main>
 
   <footer>
