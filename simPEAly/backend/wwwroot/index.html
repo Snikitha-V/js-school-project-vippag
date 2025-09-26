@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>simPEAly Demo</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@microsoft/signalr@8.0.7/dist/browser/signalr.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>simPEAly — Live OPC UA Demo</h1>
+    <nav>
+      <a href="/swagger" target="_blank">Swagger</a>
+      <a href="#mtp">MTP</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Live Chart</h2>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Current Tags</h2>
+        <table id="tags">
+          <thead><tr><th>Name</th><th>Value</th><th>Type</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="panel">
+        <h2>Active Alarms</h2>
+        <ul id="alarms" class="alarms"></ul>
+      </div>
+    </section>
+
+    <section id="mtp" class="panel">
+      <h2>MTP Upload & Docs</h2>
+      <div class="drop" id="drop">Drop AML here or <input type="file" id="file" accept=".aml,.xml"></div>
+      <div class="actions">
+        <button id="validate" disabled>Validate</button>
+        <button id="docHtml" disabled>Generate HTML</button>
+        <button id="docPdf" disabled>Generate PDF</button>
+      </div>
+      <pre id="mtpResult"></pre>
+    </section>
+  </main>
+
+  <footer>
+    <small>SignalR: <span id="status">disconnected</span></small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+ </html>
